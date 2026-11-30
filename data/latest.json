@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T08:24:58Z",
+  "generated_at": "2026-11-30T09:34:58Z",
   "indicators": [
     {
       "slug": "gdp",
@@ -525,17 +525,12 @@
       "value_type_label": "指数水平（荣枯线 50）",
       "delta_unit": "点",
       "chart_baseline": 50,
-      "latest_value": 49.3,
-      "latest_date": "2026-10",
-      "prev_value": 50.1,
-      "analysis_text": "2026年10月制造业PMI录得49.3，低于荣枯线，显示制造业活动由扩张转为收缩，景气度走弱。较上月回落0.8个百分点，收缩幅度较为明显。可能受需求不足、外需承压及季节性因素影响，企业生产预期趋于谨慎。后续需关注新订单、从业人员指数变化，以及稳增长政策对制造业信心的修复效果。",
+      "latest_value": 49.4,
+      "latest_date": "2026-11",
+      "prev_value": 49.3,
+      "analysis_text": "2026年11月制造业PMI为49.4，连续处于荣枯线下方，表明制造业景气度仍呈收缩态势。较上月回升0.1个百分点，收缩幅度略有收窄，但改善力度有限。这可能源于内需修复偏缓、部分行业去库存持续，以及外需不确定性扰动；同时稳增长政策效果或在边际显现。后续重点关注新订单与生产指数变化，以及政策落地对需求端的提振能否推动PMI重返扩张区间。",
       "secondary": null,
       "history": [
-        {
-          "date": "2024-05",
-          "value": 49.5,
-          "created_at": "2026-06-23 08:42:10"
-        },
         {
           "date": "2024-06",
           "value": 49.5,
@@ -680,6 +675,11 @@
           "date": "2026-10",
           "value": 49.3,
           "created_at": "2026-10-31 06:46:45"
+        },
+        {
+          "date": "2026-11",
+          "value": 49.4,
+          "created_at": "2026-11-30 09:34:22"
         }
       ]
     },
@@ -2292,17 +2292,12 @@
       "value_type_label": "每日中间价",
       "delta_unit": "CNY/100USD",
       "chart_baseline": null,
-      "latest_value": 670.75,
-      "latest_date": "2026-11-27",
-      "prev_value": 670.96,
-      "analysis_text": "本期人民币对美元中间价为670.75元/100美元，即1美元兑6.7075元人民币，汇率水平延续近期窄幅运行格局。较上期中间价下跌0.21个点，折合人民币升值约0.03%，变化幅度极为有限，显示官方引导汇率保持基本稳定的意图。背后可能受美元指数震荡、中美利差相对变化及市场预期趋稳等综合因素影响，短期内双向波动或成常态。后续建议重点关注美联储货币政策路径、国内经济数据表现及跨境资本流动动向。",
+      "latest_value": 670.8,
+      "latest_date": "2026-11-30",
+      "prev_value": 670.75,
+      "analysis_text": "本期人民币对美元中间价为每100美元兑670.8元人民币，数值处于平稳区间。较上期仅上升0.05元，环比近乎持平，呈微幅贬值态势，波动极为有限。可能源于美元指数窄幅震荡、国内经济基本面预期稳定及外汇市场供求平衡。后续需关注美联储政策动向、国内经济数据表现及中间价定价信号，警惕外部环境变化引发的汇率波动。",
       "secondary": null,
       "history": [
-        {
-          "date": "2026-10-19",
-          "value": 672.08,
-          "created_at": "2026-10-19 05:53:05"
-        },
         {
           "date": "2026-10-20",
           "value": 672.0,
@@ -2447,6 +2442,11 @@
           "date": "2026-11-27",
           "value": 670.75,
           "created_at": "2026-11-27 09:30:51"
+        },
+        {
+          "date": "2026-11-30",
+          "value": 670.8,
+          "created_at": "2026-11-30 09:34:47"
         }
       ]
     },
@@ -3392,7 +3392,7 @@
           "short_name": "PMI",
           "category": "增长",
           "frequency": "monthly",
-          "latest_date": "2026-10"
+          "latest_date": "2026-11"
         }
       ]
     },
@@ -3703,16 +3703,7 @@
               "day": 24,
               "is_today": false,
               "is_weekend": false,
-              "indicators": [
-                {
-                  "slug": "pmi",
-                  "name": "制造业采购经理指数 (PMI)",
-                  "short_name": "PMI",
-                  "category": "增长",
-                  "frequency": "monthly",
-                  "latest_date": "2026-10"
-                }
-              ]
+              "indicators": []
             },
             {
               "empty": false,
@@ -3767,7 +3758,7 @@
               "empty": false,
               "date": "2026-11-29",
               "day": 29,
-              "is_today": true,
+              "is_today": false,
               "is_weekend": true,
               "indicators": []
             }
@@ -3777,7 +3768,7 @@
               "empty": false,
               "date": "2026-11-30",
               "day": 30,
-              "is_today": false,
+              "is_today": true,
               "is_weekend": false,
               "indicators": []
             },
@@ -4025,7 +4016,16 @@
               "day": 24,
               "is_today": false,
               "is_weekend": false,
-              "indicators": []
+              "indicators": [
+                {
+                  "slug": "pmi",
+                  "name": "制造业采购经理指数 (PMI)",
+                  "short_name": "PMI",
+                  "category": "增长",
+                  "frequency": "monthly",
+                  "latest_date": "2026-11"
+                }
+              ]
             },
             {
               "empty": false,
@@ -4105,7 +4105,7 @@
         "short_name": "USD/CNY",
         "category": "货币",
         "frequency": "daily",
-        "latest_date": "2026-11-27"
+        "latest_date": "2026-11-30"
       }
     ]
   }

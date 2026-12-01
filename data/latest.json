@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T09:34:58Z",
+  "generated_at": "2026-12-01T17:08:09Z",
   "indicators": [
     {
       "slug": "gdp",
@@ -2292,17 +2292,12 @@
       "value_type_label": "每日中间价",
       "delta_unit": "CNY/100USD",
       "chart_baseline": null,
-      "latest_value": 670.8,
-      "latest_date": "2026-11-30",
-      "prev_value": 670.75,
-      "analysis_text": "本期人民币对美元中间价为每100美元兑670.8元人民币，数值处于平稳区间。较上期仅上升0.05元，环比近乎持平，呈微幅贬值态势，波动极为有限。可能源于美元指数窄幅震荡、国内经济基本面预期稳定及外汇市场供求平衡。后续需关注美联储政策动向、国内经济数据表现及中间价定价信号，警惕外部环境变化引发的汇率波动。",
+      "latest_value": 670.69,
+      "latest_date": "2026-12-01",
+      "prev_value": 670.8,
+      "analysis_text": "2026年12月1日人民币中间价报670.69，意味着每100美元兑换人民币较上期减少0.11元，人民币小幅升值。这一变化幅度极为有限，显示汇率保持基本稳定。可能受美元指数短期回调、中美利差变化或岁末结汇需求释放影响。后续需关注美联储政策路径、国内经济基本面及跨境资金流动，判断汇率是否延续温和双向波动。",
       "secondary": null,
       "history": [
-        {
-          "date": "2026-10-20",
-          "value": 672.0,
-          "created_at": "2026-10-20 05:44:54"
-        },
         {
           "date": "2026-10-21",
           "value": 671.92,
@@ -2447,6 +2442,11 @@
           "date": "2026-11-30",
           "value": 670.8,
           "created_at": "2026-11-30 09:34:47"
+        },
+        {
+          "date": "2026-12-01",
+          "value": 670.69,
+          "created_at": "2026-12-01 17:08:00"
         }
       ]
     },
@@ -3422,379 +3422,6 @@
     "months": [
       {
         "year": 2026,
-        "month": 11,
-        "title": "2026年11月",
-        "weekday_headers": [
-          "一",
-          "二",
-          "三",
-          "四",
-          "五",
-          "六",
-          "日"
-        ],
-        "weeks": [
-          [
-            {
-              "empty": true
-            },
-            {
-              "empty": true
-            },
-            {
-              "empty": true
-            },
-            {
-              "empty": true
-            },
-            {
-              "empty": true
-            },
-            {
-              "empty": true
-            },
-            {
-              "empty": false,
-              "date": "2026-11-01",
-              "day": 1,
-              "is_today": false,
-              "is_weekend": true,
-              "indicators": []
-            }
-          ],
-          [
-            {
-              "empty": false,
-              "date": "2026-11-02",
-              "day": 2,
-              "is_today": false,
-              "is_weekend": false,
-              "indicators": []
-            },
-            {
-              "empty": false,
-              "date": "2026-11-03",
-              "day": 3,
-              "is_today": false,
-              "is_weekend": false,
-              "indicators": []
-            },
-            {
-              "empty": false,
-              "date": "2026-11-04",
-              "day": 4,
-              "is_today": false,
-              "is_weekend": false,
-              "indicators": []
-            },
-            {
-              "empty": false,
-              "date": "2026-11-05",
-              "day": 5,
-              "is_today": false,
-              "is_weekend": false,
-              "indicators": []
-            },
-            {
-              "empty": false,
-              "date": "2026-11-06",
-              "day": 6,
-              "is_today": false,
-              "is_weekend": false,
-              "indicators": []
-            },
-            {
-              "empty": false,
-              "date": "2026-11-07",
-              "day": 7,
-              "is_today": false,
-              "is_weekend": true,
-              "indicators": []
-            },
-            {
-              "empty": false,
-              "date": "2026-11-08",
-              "day": 8,
-              "is_today": false,
-              "is_weekend": true,
-              "indicators": []
-            }
-          ],
-          [
-            {
-              "empty": false,
-              "date": "2026-11-09",
-              "day": 9,
-              "is_today": false,
-              "is_weekend": false,
-              "indicators": []
-            },
-            {
-              "empty": false,
-              "date": "2026-11-10",
-              "day": 10,
-              "is_today": false,
-              "is_weekend": false,
-              "indicators": []
-            },
-            {
-              "empty": false,
-              "date": "2026-11-11",
-              "day": 11,
-              "is_today": false,
-              "is_weekend": false,
-              "indicators": []
-            },
-            {
-              "empty": false,
-              "date": "2026-11-12",
-              "day": 12,
-              "is_today": false,
-              "is_weekend": false,
-              "indicators": []
-            },
-            {
-              "empty": false,
-              "date": "2026-11-13",
-              "day": 13,
-              "is_today": false,
-              "is_weekend": false,
-              "indicators": []
-            },
-            {
-              "empty": false,
-              "date": "2026-11-14",
-              "day": 14,
-              "is_today": false,
-              "is_weekend": true,
-              "indicators": []
-            },
-            {
-              "empty": false,
-              "date": "2026-11-15",
-              "day": 15,
-              "is_today": false,
-              "is_weekend": true,
-              "indicators": []
-            }
-          ],
-          [
-            {
-              "empty": false,
-              "date": "2026-11-16",
-              "day": 16,
-              "is_today": false,
-              "is_weekend": false,
-              "indicators": []
-            },
-            {
-              "empty": false,
-              "date": "2026-11-17",
-              "day": 17,
-              "is_today": false,
-              "is_weekend": false,
-              "indicators": [
-                {
-                  "slug": "industrial_production",
-                  "name": "规模以上工业增加值 同比",
-                  "short_name": "工业增加值",
-                  "category": "增长",
-                  "frequency": "monthly",
-                  "latest_date": "2026-10"
-                }
-              ]
-            },
-            {
-              "empty": false,
-              "date": "2026-11-18",
-              "day": 18,
-              "is_today": false,
-              "is_weekend": false,
-              "indicators": []
-            },
-            {
-              "empty": false,
-              "date": "2026-11-19",
-              "day": 19,
-              "is_today": false,
-              "is_weekend": false,
-              "indicators": []
-            },
-            {
-              "empty": false,
-              "date": "2026-11-20",
-              "day": 20,
-              "is_today": false,
-              "is_weekend": false,
-              "indicators": [
-                {
-                  "slug": "cpi",
-                  "name": "居民消费价格指数 (CPI) 同比",
-                  "short_name": "CPI",
-                  "category": "物价",
-                  "frequency": "monthly",
-                  "latest_date": "2026-10"
-                }
-              ]
-            },
-            {
-              "empty": false,
-              "date": "2026-11-21",
-              "day": 21,
-              "is_today": false,
-              "is_weekend": true,
-              "indicators": [
-                {
-                  "slug": "ppi",
-                  "name": "工业生产者出厂价格指数 (PPI) 同比",
-                  "short_name": "PPI",
-                  "category": "物价",
-                  "frequency": "monthly",
-                  "latest_date": "2026-10"
-                }
-              ]
-            },
-            {
-              "empty": false,
-              "date": "2026-11-22",
-              "day": 22,
-              "is_today": false,
-              "is_weekend": true,
-              "indicators": [
-                {
-                  "slug": "retail_sales",
-                  "name": "社会消费品零售总额 同比",
-                  "short_name": "社零总额",
-                  "category": "增长",
-                  "frequency": "monthly",
-                  "latest_date": "2026-10"
-                },
-                {
-                  "slug": "m2",
-                  "name": "货币供应量 (M2) 同比",
-                  "short_name": "M2",
-                  "category": "货币",
-                  "frequency": "monthly",
-                  "latest_date": "2026-10"
-                },
-                {
-                  "slug": "new_loan",
-                  "name": "新增人民币贷款（当月）",
-                  "short_name": "新增贷款",
-                  "category": "货币",
-                  "frequency": "monthly",
-                  "latest_date": "2026-10"
-                }
-              ]
-            }
-          ],
-          [
-            {
-              "empty": false,
-              "date": "2026-11-23",
-              "day": 23,
-              "is_today": false,
-              "is_weekend": false,
-              "indicators": []
-            },
-            {
-              "empty": false,
-              "date": "2026-11-24",
-              "day": 24,
-              "is_today": false,
-              "is_weekend": false,
-              "indicators": []
-            },
-            {
-              "empty": false,
-              "date": "2026-11-25",
-              "day": 25,
-              "is_today": false,
-              "is_weekend": false,
-              "indicators": []
-            },
-            {
-              "empty": false,
-              "date": "2026-11-26",
-              "day": 26,
-              "is_today": false,
-              "is_weekend": false,
-              "indicators": []
-            },
-            {
-              "empty": false,
-              "date": "2026-11-27",
-              "day": 27,
-              "is_today": false,
-              "is_weekend": false,
-              "indicators": [
-                {
-                  "slug": "m1",
-                  "name": "货币供应量 (M1) 同比",
-                  "short_name": "M1",
-                  "category": "货币",
-                  "frequency": "monthly",
-                  "latest_date": "2026-10"
-                },
-                {
-                  "slug": "m1_m2_scissor",
-                  "name": "M1-M2 剪刀差",
-                  "short_name": "M1-M2 剪刀差",
-                  "category": "货币",
-                  "frequency": "monthly",
-                  "latest_date": "2026-10"
-                }
-              ]
-            },
-            {
-              "empty": false,
-              "date": "2026-11-28",
-              "day": 28,
-              "is_today": false,
-              "is_weekend": true,
-              "indicators": []
-            },
-            {
-              "empty": false,
-              "date": "2026-11-29",
-              "day": 29,
-              "is_today": false,
-              "is_weekend": true,
-              "indicators": []
-            }
-          ],
-          [
-            {
-              "empty": false,
-              "date": "2026-11-30",
-              "day": 30,
-              "is_today": true,
-              "is_weekend": false,
-              "indicators": []
-            },
-            {
-              "empty": true
-            },
-            {
-              "empty": true
-            },
-            {
-              "empty": true
-            },
-            {
-              "empty": true
-            },
-            {
-              "empty": true
-            },
-            {
-              "empty": true
-            }
-          ]
-        ]
-      },
-      {
-        "year": 2026,
         "month": 12,
         "title": "2026年12月",
         "weekday_headers": [
@@ -3815,7 +3442,7 @@
               "empty": false,
               "date": "2026-12-01",
               "day": 1,
-              "is_today": false,
+              "is_today": true,
               "is_weekend": false,
               "indicators": []
             },
@@ -3949,7 +3576,16 @@
               "day": 17,
               "is_today": false,
               "is_weekend": false,
-              "indicators": []
+              "indicators": [
+                {
+                  "slug": "industrial_production",
+                  "name": "规模以上工业增加值 同比",
+                  "short_name": "工业增加值",
+                  "category": "增长",
+                  "frequency": "monthly",
+                  "latest_date": "2026-10"
+                }
+              ]
             },
             {
               "empty": false,
@@ -3973,7 +3609,16 @@
               "day": 20,
               "is_today": false,
               "is_weekend": true,
-              "indicators": []
+              "indicators": [
+                {
+                  "slug": "cpi",
+                  "name": "居民消费价格指数 (CPI) 同比",
+                  "short_name": "CPI",
+                  "category": "物价",
+                  "frequency": "monthly",
+                  "latest_date": "2026-10"
+                }
+              ]
             }
           ],
           [
@@ -3983,7 +3628,16 @@
               "day": 21,
               "is_today": false,
               "is_weekend": false,
-              "indicators": []
+              "indicators": [
+                {
+                  "slug": "ppi",
+                  "name": "工业生产者出厂价格指数 (PPI) 同比",
+                  "short_name": "PPI",
+                  "category": "物价",
+                  "frequency": "monthly",
+                  "latest_date": "2026-10"
+                }
+              ]
             },
             {
               "empty": false,
@@ -3993,12 +3647,36 @@
               "is_weekend": false,
               "indicators": [
                 {
+                  "slug": "retail_sales",
+                  "name": "社会消费品零售总额 同比",
+                  "short_name": "社零总额",
+                  "category": "增长",
+                  "frequency": "monthly",
+                  "latest_date": "2026-10"
+                },
+                {
                   "slug": "lpr_1y",
                   "name": "贷款市场报价利率 (LPR) 1年期",
                   "short_name": "LPR 1Y",
                   "category": "货币",
                   "frequency": "monthly",
                   "latest_date": "2026-11-20"
+                },
+                {
+                  "slug": "m2",
+                  "name": "货币供应量 (M2) 同比",
+                  "short_name": "M2",
+                  "category": "货币",
+                  "frequency": "monthly",
+                  "latest_date": "2026-10"
+                },
+                {
+                  "slug": "new_loan",
+                  "name": "新增人民币贷款（当月）",
+                  "short_name": "新增贷款",
+                  "category": "货币",
+                  "frequency": "monthly",
+                  "latest_date": "2026-10"
                 }
               ]
             },
@@ -4049,7 +3727,24 @@
               "day": 27,
               "is_today": false,
               "is_weekend": true,
-              "indicators": []
+              "indicators": [
+                {
+                  "slug": "m1",
+                  "name": "货币供应量 (M1) 同比",
+                  "short_name": "M1",
+                  "category": "货币",
+                  "frequency": "monthly",
+                  "latest_date": "2026-10"
+                },
+                {
+                  "slug": "m1_m2_scissor",
+                  "name": "M1-M2 剪刀差",
+                  "short_name": "M1-M2 剪刀差",
+                  "category": "货币",
+                  "frequency": "monthly",
+                  "latest_date": "2026-10"
+                }
+              ]
             }
           ],
           [
@@ -4096,6 +3791,301 @@
             }
           ]
         ]
+      },
+      {
+        "year": 2027,
+        "month": 1,
+        "title": "2027年1月",
+        "weekday_headers": [
+          "一",
+          "二",
+          "三",
+          "四",
+          "五",
+          "六",
+          "日"
+        ],
+        "weeks": [
+          [
+            {
+              "empty": true
+            },
+            {
+              "empty": true
+            },
+            {
+              "empty": true
+            },
+            {
+              "empty": true
+            },
+            {
+              "empty": false,
+              "date": "2027-01-01",
+              "day": 1,
+              "is_today": false,
+              "is_weekend": false,
+              "indicators": []
+            },
+            {
+              "empty": false,
+              "date": "2027-01-02",
+              "day": 2,
+              "is_today": false,
+              "is_weekend": true,
+              "indicators": []
+            },
+            {
+              "empty": false,
+              "date": "2027-01-03",
+              "day": 3,
+              "is_today": false,
+              "is_weekend": true,
+              "indicators": []
+            }
+          ],
+          [
+            {
+              "empty": false,
+              "date": "2027-01-04",
+              "day": 4,
+              "is_today": false,
+              "is_weekend": false,
+              "indicators": []
+            },
+            {
+              "empty": false,
+              "date": "2027-01-05",
+              "day": 5,
+              "is_today": false,
+              "is_weekend": false,
+              "indicators": []
+            },
+            {
+              "empty": false,
+              "date": "2027-01-06",
+              "day": 6,
+              "is_today": false,
+              "is_weekend": false,
+              "indicators": []
+            },
+            {
+              "empty": false,
+              "date": "2027-01-07",
+              "day": 7,
+              "is_today": false,
+              "is_weekend": false,
+              "indicators": []
+            },
+            {
+              "empty": false,
+              "date": "2027-01-08",
+              "day": 8,
+              "is_today": false,
+              "is_weekend": false,
+              "indicators": []
+            },
+            {
+              "empty": false,
+              "date": "2027-01-09",
+              "day": 9,
+              "is_today": false,
+              "is_weekend": true,
+              "indicators": []
+            },
+            {
+              "empty": false,
+              "date": "2027-01-10",
+              "day": 10,
+              "is_today": false,
+              "is_weekend": true,
+              "indicators": []
+            }
+          ],
+          [
+            {
+              "empty": false,
+              "date": "2027-01-11",
+              "day": 11,
+              "is_today": false,
+              "is_weekend": false,
+              "indicators": []
+            },
+            {
+              "empty": false,
+              "date": "2027-01-12",
+              "day": 12,
+              "is_today": false,
+              "is_weekend": false,
+              "indicators": []
+            },
+            {
+              "empty": false,
+              "date": "2027-01-13",
+              "day": 13,
+              "is_today": false,
+              "is_weekend": false,
+              "indicators": []
+            },
+            {
+              "empty": false,
+              "date": "2027-01-14",
+              "day": 14,
+              "is_today": false,
+              "is_weekend": false,
+              "indicators": []
+            },
+            {
+              "empty": false,
+              "date": "2027-01-15",
+              "day": 15,
+              "is_today": false,
+              "is_weekend": false,
+              "indicators": []
+            },
+            {
+              "empty": false,
+              "date": "2027-01-16",
+              "day": 16,
+              "is_today": false,
+              "is_weekend": true,
+              "indicators": []
+            },
+            {
+              "empty": false,
+              "date": "2027-01-17",
+              "day": 17,
+              "is_today": false,
+              "is_weekend": true,
+              "indicators": []
+            }
+          ],
+          [
+            {
+              "empty": false,
+              "date": "2027-01-18",
+              "day": 18,
+              "is_today": false,
+              "is_weekend": false,
+              "indicators": []
+            },
+            {
+              "empty": false,
+              "date": "2027-01-19",
+              "day": 19,
+              "is_today": false,
+              "is_weekend": false,
+              "indicators": []
+            },
+            {
+              "empty": false,
+              "date": "2027-01-20",
+              "day": 20,
+              "is_today": false,
+              "is_weekend": false,
+              "indicators": []
+            },
+            {
+              "empty": false,
+              "date": "2027-01-21",
+              "day": 21,
+              "is_today": false,
+              "is_weekend": false,
+              "indicators": []
+            },
+            {
+              "empty": false,
+              "date": "2027-01-22",
+              "day": 22,
+              "is_today": false,
+              "is_weekend": false,
+              "indicators": []
+            },
+            {
+              "empty": false,
+              "date": "2027-01-23",
+              "day": 23,
+              "is_today": false,
+              "is_weekend": true,
+              "indicators": [
+                {
+                  "slug": "gdp",
+                  "name": "国内生产总值 (GDP) 同比",
+                  "short_name": "GDP",
+                  "category": "增长",
+                  "frequency": "quarterly",
+                  "latest_date": "2026-Q3"
+                }
+              ]
+            },
+            {
+              "empty": false,
+              "date": "2027-01-24",
+              "day": 24,
+              "is_today": false,
+              "is_weekend": true,
+              "indicators": []
+            }
+          ],
+          [
+            {
+              "empty": false,
+              "date": "2027-01-25",
+              "day": 25,
+              "is_today": false,
+              "is_weekend": false,
+              "indicators": []
+            },
+            {
+              "empty": false,
+              "date": "2027-01-26",
+              "day": 26,
+              "is_today": false,
+              "is_weekend": false,
+              "indicators": []
+            },
+            {
+              "empty": false,
+              "date": "2027-01-27",
+              "day": 27,
+              "is_today": false,
+              "is_weekend": false,
+              "indicators": []
+            },
+            {
+              "empty": false,
+              "date": "2027-01-28",
+              "day": 28,
+              "is_today": false,
+              "is_weekend": false,
+              "indicators": []
+            },
+            {
+              "empty": false,
+              "date": "2027-01-29",
+              "day": 29,
+              "is_today": false,
+              "is_weekend": false,
+              "indicators": []
+            },
+            {
+              "empty": false,
+              "date": "2027-01-30",
+              "day": 30,
+              "is_today": false,
+              "is_weekend": true,
+              "indicators": []
+            },
+            {
+              "empty": false,
+              "date": "2027-01-31",
+              "day": 31,
+              "is_today": false,
+              "is_weekend": true,
+              "indicators": []
+            }
+          ]
+        ]
       }
     ],
     "daily_indicators": [
@@ -4105,7 +4095,7 @@
         "short_name": "USD/CNY",
         "category": "货币",
         "frequency": "daily",
-        "latest_date": "2026-11-30"
+        "latest_date": "2026-12-01"
       }
     ]
   }

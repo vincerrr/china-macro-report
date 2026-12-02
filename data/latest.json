@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T17:08:09Z",
+  "generated_at": "2026-12-02T22:30:19Z",
   "indicators": [
     {
       "slug": "gdp",
@@ -2292,17 +2292,12 @@
       "value_type_label": "每日中间价",
       "delta_unit": "CNY/100USD",
       "chart_baseline": null,
-      "latest_value": 670.69,
-      "latest_date": "2026-12-01",
-      "prev_value": 670.8,
-      "analysis_text": "2026年12月1日人民币中间价报670.69，意味着每100美元兑换人民币较上期减少0.11元，人民币小幅升值。这一变化幅度极为有限，显示汇率保持基本稳定。可能受美元指数短期回调、中美利差变化或岁末结汇需求释放影响。后续需关注美联储政策路径、国内经济基本面及跨境资金流动，判断汇率是否延续温和双向波动。",
+      "latest_value": 670.79,
+      "latest_date": "2026-12-02",
+      "prev_value": 670.69,
+      "analysis_text": "本期人民币对美元中间价为670.79人民币/100美元，即1美元兑6.7079元，处于相对稳定区间。较上期上行0.10个点，幅度极小，显示人民币兑美元出现微幅贬值，整体走势趋稳。该变动或受隔夜美元指数波动、市场供需及逆周期调节因素影响，但波动未超日常范围。后续需关注美联储政策预期、国内经济基本面对汇率情绪的扰动，以及中间价是否延续双向波动格局。",
       "secondary": null,
       "history": [
-        {
-          "date": "2026-10-21",
-          "value": 671.92,
-          "created_at": "2026-10-21 05:48:35"
-        },
         {
           "date": "2026-10-22",
           "value": 671.95,
@@ -2447,6 +2442,11 @@
           "date": "2026-12-01",
           "value": 670.69,
           "created_at": "2026-12-01 17:08:00"
+        },
+        {
+          "date": "2026-12-02",
+          "value": 670.79,
+          "created_at": "2026-12-02 22:30:07"
         }
       ]
     },
@@ -3442,7 +3442,7 @@
               "empty": false,
               "date": "2026-12-01",
               "day": 1,
-              "is_today": true,
+              "is_today": false,
               "is_weekend": false,
               "indicators": []
             },
@@ -3450,7 +3450,7 @@
               "empty": false,
               "date": "2026-12-02",
               "day": 2,
-              "is_today": false,
+              "is_today": true,
               "is_weekend": false,
               "indicators": []
             },
@@ -4095,7 +4095,7 @@
         "short_name": "USD/CNY",
         "category": "货币",
         "frequency": "daily",
-        "latest_date": "2026-12-01"
+        "latest_date": "2026-12-02"
       }
     ]
   }

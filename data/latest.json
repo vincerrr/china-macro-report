@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:43:44Z",
+  "generated_at": "2026-12-09T12:27:43Z",
   "indicators": [
     {
       "slug": "gdp",
@@ -1038,16 +1038,16 @@
       "value_type_label": "月度同比",
       "delta_unit": "个百分点",
       "chart_baseline": 0,
-      "latest_value": 0.7,
-      "latest_date": "2026-10",
-      "prev_value": 0.9,
-      "analysis_text": "0.7%的CPI同比涨幅处于温和区间下沿，明显低于2%-3%的常态区间，反映当前总需求偏弱、通胀动能不足，但尚未陷入通缩。较上期0.9%回落0.2个百分点，边际上延续下行趋势，价格修复进程有所反复。背后可能受食品价格季节性回落、能源价格低位运行及核心需求恢复缓慢共同影响。后续关注CPI能否守住正值区间，以及剔除食品能源后的核心CPI是否企稳，这将是判断内需修复力度的关键信号。",
+      "latest_value": 0.6,
+      "latest_date": "2026-11",
+      "prev_value": 0.7,
+      "analysis_text": "2026年11月CPI同比上涨0.6%，处于温和通胀区间下沿，但明显低于常态中枢，反映居民端价格动能偏弱。涨幅较10月回落0.1个百分点，边际再度走低，显示物价修复基础不牢。背后可能受食品价格回落、国际油价低位及内需恢复节奏偏缓共同影响，也需考虑上年同期基数扰动。后续重点关注核心CPI走势、服务消费价格变化，以及稳增长政策对总需求的提振效果。",
       "secondary": {
         "label": "环比",
         "unit": "%",
         "display": "chart_line",
-        "latest_value": 0.0,
-        "latest_date": "2026-10",
+        "latest_value": -0.2,
+        "latest_date": "2026-11",
         "history": [
           {
             "date": "2008-01",
@@ -1952,15 +1952,14 @@
           {
             "date": "2026-10",
             "value": 0.0
+          },
+          {
+            "date": "2026-11",
+            "value": -0.2
           }
         ]
       },
       "history": [
-        {
-          "date": "2024-05",
-          "value": 0.3,
-          "created_at": "2026-06-22 08:27:45"
-        },
         {
           "date": "2024-06",
           "value": 0.2,
@@ -2105,6 +2104,11 @@
           "date": "2026-10",
           "value": 0.7,
           "created_at": "2026-11-09 07:43:59"
+        },
+        {
+          "date": "2026-11",
+          "value": 0.6,
+          "created_at": "2026-12-09 12:26:56"
         }
       ]
     },
@@ -2121,17 +2125,12 @@
       "value_type_label": "月度同比",
       "delta_unit": "个百分点",
       "chart_baseline": 0,
-      "latest_value": 5.7,
-      "latest_date": "2026-10",
-      "prev_value": 5.0,
-      "analysis_text": "2026年10月PPI同比上涨5.7%，处于明显扩张区间，反映工业品价格整体上行，企业营收端或受益。较9月的5.0%加快0.7个百分点，涨幅显著扩大，显示工业领域价格压力有所升温。可能受大宗商品价格波动、部分行业供给偏紧及需求回暖预期影响，亦需关注基数效应。后续应重点跟踪价格向CPI的传导节奏，以及上游涨价对中下游企业利润的挤压效应。",
+      "latest_value": 5.3,
+      "latest_date": "2026-11",
+      "prev_value": 5.7,
+      "analysis_text": "2026年11月PPI同比上涨5.3%，涨幅较上月回落0.4个百分点，仍处高位运行。该水平表明工业品价格整体偏强，但涨势明显放缓，企业成本压力或有边际缓解。涨幅收窄可能受高基数效应、大宗商品价格回调及下游需求恢复力度不足等因素共同影响。后续需关注国际商品价格走势、PPI向CPI的传导效率，以及工业利润在价格变动中的承压情况。若涨幅持续回落，政策重心或向稳增长倾斜。",
       "secondary": null,
       "history": [
-        {
-          "date": "2024-05",
-          "value": -1.4,
-          "created_at": "2026-06-23 08:42:25"
-        },
         {
           "date": "2024-06",
           "value": -0.8,
@@ -2276,6 +2275,11 @@
           "date": "2026-10",
           "value": 5.7,
           "created_at": "2026-11-09 07:44:06"
+        },
+        {
+          "date": "2026-11",
+          "value": 5.3,
+          "created_at": "2026-12-09 12:27:02"
         }
       ]
     },
@@ -2292,17 +2296,12 @@
       "value_type_label": "每日中间价",
       "delta_unit": "CNY/100USD",
       "chart_baseline": null,
-      "latest_value": 670.62,
-      "latest_date": "2026-12-08",
-      "prev_value": 670.73,
-      "analysis_text": "本期人民币对美元中间价为670.62，即1美元兑6.7062元，延续近期相对强势格局。较上期下调0.11个基点，人民币小幅升值，幅度有限，显示汇率运行平稳。背后可能受美元指数阶段性走弱、中美利差变化及年末外贸结汇需求等因素影响。后续需关注美联储货币政策动向、美元走势及国内经济基本面变化，预计人民币汇率仍将保持双向波动。",
+      "latest_value": 670.81,
+      "latest_date": "2026-12-09",
+      "prev_value": 670.62,
+      "analysis_text": "",
       "secondary": null,
       "history": [
-        {
-          "date": "2026-10-28",
-          "value": 671.65,
-          "created_at": "2026-10-28 06:43:04"
-        },
         {
           "date": "2026-10-29",
           "value": 671.47,
@@ -2447,6 +2446,11 @@
           "date": "2026-12-08",
           "value": 670.62,
           "created_at": "2026-12-08 11:43:28"
+        },
+        {
+          "date": "2026-12-09",
+          "value": 670.81,
+          "created_at": "2026-12-09 12:27:27"
         }
       ]
     },
@@ -3329,20 +3333,15 @@
           "short_name": "CPI",
           "category": "物价",
           "frequency": "monthly",
-          "latest_date": "2026-10"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-21",
-      "indicators": [
+          "latest_date": "2026-11"
+        },
         {
           "slug": "ppi",
           "name": "工业生产者出厂价格指数 (PPI) 同比",
           "short_name": "PPI",
           "category": "物价",
           "frequency": "monthly",
-          "latest_date": "2026-10"
+          "latest_date": "2026-11"
         }
       ]
     },
@@ -3500,7 +3499,7 @@
               "empty": false,
               "date": "2026-12-08",
               "day": 8,
-              "is_today": true,
+              "is_today": false,
               "is_weekend": false,
               "indicators": []
             },
@@ -3508,7 +3507,7 @@
               "empty": false,
               "date": "2026-12-09",
               "day": 9,
-              "is_today": false,
+              "is_today": true,
               "is_weekend": false,
               "indicators": []
             },
@@ -3616,7 +3615,15 @@
                   "short_name": "CPI",
                   "category": "物价",
                   "frequency": "monthly",
-                  "latest_date": "2026-10"
+                  "latest_date": "2026-11"
+                },
+                {
+                  "slug": "ppi",
+                  "name": "工业生产者出厂价格指数 (PPI) 同比",
+                  "short_name": "PPI",
+                  "category": "物价",
+                  "frequency": "monthly",
+                  "latest_date": "2026-11"
                 }
               ]
             }
@@ -3628,16 +3635,7 @@
               "day": 21,
               "is_today": false,
               "is_weekend": false,
-              "indicators": [
-                {
-                  "slug": "ppi",
-                  "name": "工业生产者出厂价格指数 (PPI) 同比",
-                  "short_name": "PPI",
-                  "category": "物价",
-                  "frequency": "monthly",
-                  "latest_date": "2026-10"
-                }
-              ]
+              "indicators": []
             },
             {
               "empty": false,
@@ -4095,7 +4093,7 @@
         "short_name": "USD/CNY",
         "category": "货币",
         "frequency": "daily",
-        "latest_date": "2026-12-08"
+        "latest_date": "2026-12-09"
       }
     ]
   }

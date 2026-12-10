@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:27:43Z",
+  "generated_at": "2026-12-10T15:09:27Z",
   "indicators": [
     {
       "slug": "gdp",
@@ -2296,17 +2296,12 @@
       "value_type_label": "每日中间价",
       "delta_unit": "CNY/100USD",
       "chart_baseline": null,
-      "latest_value": 670.81,
-      "latest_date": "2026-12-09",
-      "prev_value": 670.62,
-      "analysis_text": "",
+      "latest_value": 670.53,
+      "latest_date": "2026-12-10",
+      "prev_value": 670.81,
+      "analysis_text": "本期人民币对美元中间价为670.53，即100美元兑670.53元人民币，较上期下降0.28个点，人民币小幅升值。该水平反映当前人民币汇率保持相对强势，贬值压力暂缓。短期变化或受美元指数回调、中美利差收窄预期及年末结汇需求增多影响。后续需关注美联储政策路径、跨境资金流动及国内经济复苏力度，汇率或维持双向波动。",
       "secondary": null,
       "history": [
-        {
-          "date": "2026-10-29",
-          "value": 671.47,
-          "created_at": "2026-10-29 06:50:15"
-        },
         {
           "date": "2026-10-30",
           "value": 671.38,
@@ -2451,6 +2446,11 @@
           "date": "2026-12-09",
           "value": 670.81,
           "created_at": "2026-12-09 12:27:27"
+        },
+        {
+          "date": "2026-12-10",
+          "value": 670.53,
+          "created_at": "2026-12-10 15:09:14"
         }
       ]
     },
@@ -3507,7 +3507,7 @@
               "empty": false,
               "date": "2026-12-09",
               "day": 9,
-              "is_today": true,
+              "is_today": false,
               "is_weekend": false,
               "indicators": []
             },
@@ -3515,7 +3515,7 @@
               "empty": false,
               "date": "2026-12-10",
               "day": 10,
-              "is_today": false,
+              "is_today": true,
               "is_weekend": false,
               "indicators": []
             },
@@ -4093,7 +4093,7 @@
         "short_name": "USD/CNY",
         "category": "货币",
         "frequency": "daily",
-        "latest_date": "2026-12-09"
+        "latest_date": "2026-12-10"
       }
     ]
   }

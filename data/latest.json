@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T16:11:16Z",
+  "generated_at": "2026-12-12T15:27:18Z",
   "indicators": [
     {
       "slug": "gdp",
@@ -3523,7 +3523,7 @@
               "empty": false,
               "date": "2026-12-11",
               "day": 11,
-              "is_today": true,
+              "is_today": false,
               "is_weekend": false,
               "indicators": []
             },
@@ -3531,7 +3531,7 @@
               "empty": false,
               "date": "2026-12-12",
               "day": 12,
-              "is_today": false,
+              "is_today": true,
               "is_weekend": true,
               "indicators": []
             },
